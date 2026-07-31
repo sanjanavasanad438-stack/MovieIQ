@@ -9,7 +9,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, precision_score, recall_score, confusion_matrix
 
 st.title("🎬 MovieIQ")
-df = pd.read_csv("data/movies.csv")
+df = pd.read_csv("movies.csv")
 st.sidebar.header("Movie Filters")
 
 min_vote = st.sidebar.slider(
